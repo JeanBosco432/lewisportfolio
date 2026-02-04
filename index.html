@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Jean Bosco</title>
+  <meta name="description" content="Portfolio : productions (PDF) & projets web." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav">
+      <div class="brand">Portfolio</div>
+      <div class="navlinks">
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="hero">
+      <h1>Jean Bosco</h1>
+      <p class="sub">
+        Mes réalisations : productions graphiques, articles (evergreen & news), fiches produits, articles de blog et projets web.
+      </p>
+
+      <div class="topbar" id="projets">
+        <div class="filters" id="filters"></div>
+        <input class="search" id="search" placeholder="Rechercher (titre, catégorie, tags)..." />
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="grid" id="grid"></section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p class="sub">Ajoutez ici vos infos (email, WhatsApp, LinkedIn…).</p>
+      <div class="contactbox">
+        <div>
+          <div class="label">Email</div>
+          <div class="value">votreemail@exemple.com</div>
+        </div>
+        <div>
+          <div class="label">WhatsApp</div>
+          <div class="value">+33 …</div>
+        </div>
+        <div>
+          <div class="label">LinkedIn</div>
+          <div class="value">Lien</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© <span id="year"></span> — Portfolio</span>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
